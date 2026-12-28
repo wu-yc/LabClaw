@@ -552,5 +552,4 @@ Adapt language, terminology, and conventions to match the specific scientific di
 
 ---
 
-> **Extended Reference**: For detailed tool tables, examples, and templates, read `REFERENCE.md` in this skill directory.
-> The agent can access it via: `read skills/scientific-writing/REFERENCE.md`
+> **Extended Reference**: For detailed tool tables, examples, and templates, read the files in `references/` and `assets/` next to this file.

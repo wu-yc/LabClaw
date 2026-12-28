@@ -166,12 +166,12 @@ python scripts/slides_to_pdf.py slides/*.png -o presentation.pdf
 
 ### PPT Workflow: PowerPoint with Generated Visuals
 
-When creating PowerPoint presentations, use Nano Banana Pro to generate images and figures for each slide, then add text separately using the PPTX skill.
+When creating PowerPoint presentations, use Nano Banana Pro to generate images and figures for each slide, then add text separately with PptxGenJS or python-pptx.
 
 **How it works:**
 1. **Plan the deck**: Create content plan for each slide
 2. **Generate visuals**: Use Nano Banana Pro with `--visual-only` flag to create images for slides
-3. **Build PPTX**: Use the PPTX skill (html2pptx or template-based) to create slides with generated visuals and separate text
+3. **Build PPTX**: Use PptxGenJS or python-pptx to create slides with generated visuals and separate text
 
 **Step 1: Generate Visuals for Each Slide**
 
@@ -186,14 +186,14 @@ python scripts/generate_slide_image.py "Neural network architecture diagram show
 python scripts/generate_slide_image.py "Before and after comparison showing improvement: left side shows cluttered data, right side shows organized insights. Arrow connecting them. Professional business style." -o figures/results_visual.png --visual-only
 ```
 
-**Step 2: Build PowerPoint with PPTX Skill**
+**Step 2: Build the PowerPoint File**
 
-Use the PPTX skill's html2pptx workflow to create slides that include:
+Use PptxGenJS or python-pptx to create slides that include:
 - Generated images from step 1
 - Title and body text added separately
 - Professional layout and formatting
 
-See `document-skills/pptx/SKILL.md` for complete PPTX creation documentation.
+See `assets/powerpoint_design_guide.md` for how to build the file.
 
 ---
 
@@ -717,12 +717,11 @@ and discussion (slides 13-14) BEFORE creating slides.
 
 **Choose Implementation Method**:
 
-**Option A: PowerPoint (via PPTX skill)**
+**Option A: PowerPoint**
 1. Read `assets/powerpoint_design_guide.md`
-2. Read `document-skills/pptx/SKILL.md`
-3. Choose approach (programmatic or template-based)
-4. Create master slides with consistent design
-5. Build presentation following outline
+2. Choose approach (programmatic or template-based)
+3. Create master slides with consistent design
+4. Build presentation following outline
 
 **Option B: LaTeX Beamer**
 1. Read `references/beamer_guide.md`
@@ -733,7 +732,7 @@ and discussion (slides 13-14) BEFORE creating slides.
 
 **Design Considerations** (Make It Visually Appealing):
 - **Select MODERN color palette**: Match your topic (biotech=vibrant, physics=sleek, health=warm)
-  - Use pptx skill's color palette examples (Teal & Coral, Bold Red, Deep Purple & Emerald, etc.)
+  - Try color pairs such as those in the design guide (Teal & Coral, Bold Red, Deep Purple & Emerald, etc.)
   - NOT just default blue/gray themes
   - 3-5 colors with high contrast
 - **Choose clean fonts**: Sans-serif, large sizes (24pt+ body)
@@ -882,7 +881,7 @@ soffice --headless --convert-to pdf presentation.pptx
 - Use for PowerPoint creation and editing
 - Leverage scripts for template workflows
 - Use thumbnail generation for validation
-- Reference html2pptx for programmatic creation
+- Use PptxGenJS or python-pptx for programmatic creation
 
 **Data Visualization**:
 - Create presentation-appropriate figures
@@ -1118,10 +1117,10 @@ If you need editable slides (e.g., for company templates):
    ```bash
    python scripts/generate_slide_image.py "diagram description" -o figures/fig1.png --visual-only
    ```
-3. **Build PPTX** using the PPTX skill with generated images
+3. **Build PPTX** using PptxGenJS or python-pptx with generated images
 4. **Add text** separately using PPTX workflow
 
-See `document-skills/pptx/SKILL.md` for complete PowerPoint workflow.
+See `assets/powerpoint_design_guide.md` for the complete PowerPoint workflow.
 
 ## Summary: Key Principles
 

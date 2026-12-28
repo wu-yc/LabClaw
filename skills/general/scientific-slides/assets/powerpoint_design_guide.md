@@ -2,7 +2,7 @@
 
 ## Overview
 
-This guide provides comprehensive instructions for creating professional scientific presentations using PowerPoint, with emphasis on integration with the pptx skill for programmatic creation and best practices for scientific content.
+This guide provides comprehensive instructions for creating professional scientific presentations using PowerPoint, with emphasis on programmatic creation and best practices for scientific content.
 
 **CRITICAL**: Avoid dry, text-heavy presentations. Scientific slides should be:
 - **Visually engaging**: High-quality images, figures, diagrams on EVERY slide
@@ -13,28 +13,26 @@ This guide provides comprehensive instructions for creating professional scienti
 
 **Anti-Pattern Warning**: All-bullet-point slides with black text on white background = instant boredom and forgotten science.
 
-## Using the PPTX Skill
+## Building the PowerPoint File
 
 ### Reference
 
-For complete technical documentation on PowerPoint creation, refer to:
-- **Main documentation**: `document-skills/pptx/SKILL.md`
-- **HTML to PowerPoint workflow**: Detailed in `pptx/html2pptx.md`
-- **OOXML editing**: For advanced editing in `pptx/ooxml.md`
+Technical documentation:
+- **New files from JavaScript**: [PptxGenJS](https://gitbrent.github.io/PptxGenJS/)
+- **New files and template edits from Python**: [python-pptx](https://python-pptx.readthedocs.io/)
 
 ### Two Approaches to PowerPoint Creation
 
-#### 1. Programmatic Creation (html2pptx)
+#### 1. Programmatic Creation (PptxGenJS)
 
 **Best for**: Creating presentations from scratch with custom designs and data visualizations.
 
 **Workflow**:
-1. Read `document-skills/pptx/SKILL.md` completely
-2. Design slides in HTML with proper dimensions (720pt × 405pt for 16:9)
-3. Create JavaScript file using `html2pptx()` function
-4. Add charts and tables using PptxGenJS API
-5. Generate thumbnails and validate visually
-6. Iterate based on visual inspection
+1. Plan each slide on a 16:9 page (10 × 5.625 inches)
+2. Write a JavaScript file that adds text, images and shapes with PptxGenJS
+3. Add charts and tables using the PptxGenJS API
+4. Convert to images and check every slide
+5. Iterate based on visual inspection
 
 **Example Structure**:
 ```javascript
@@ -252,7 +250,6 @@ Consider your subject matter and audience:
 - **Medicine/Healthcare**: Teal (#5EA8A7), Coral (#FE4447), White (#FFFFFF)
 - **Environmental Science**: Sage (#87A96B), Terracotta (#E07A5F), Cream (#F4F1DE)
 
-See full palette options in pptx skill SKILL.md (lines 76-94).
 
 **Step 1: Plan Design System** (With Modern Palette)
 ```javascript
@@ -594,12 +591,6 @@ prs.save("output.pptx")
 - Icon libraries (Noun Project)
 - Image editing (PowerPoint built-in, external tools)
 
-**PPTX Skill Documentation**:
-- `document-skills/pptx/SKILL.md`: Main documentation
-- `document-skills/pptx/html2pptx.md`: HTML to PPTX workflow
-- `document-skills/pptx/ooxml.md`: Advanced editing
-- `document-skills/pptx/scripts/`: Utility scripts
-
 ## Quick Reference
 
 ### Common Slide Dimensions
@@ -658,5 +649,5 @@ Effective PowerPoint presentations for science require:
 5. Visual validation
 6. Accessibility considerations
 
-Use the pptx skill for programmatic creation and the visual review workflow to ensure professional quality before presenting.
+Use PptxGenJS or python-pptx for programmatic creation and the visual review workflow to ensure professional quality before presenting.
 

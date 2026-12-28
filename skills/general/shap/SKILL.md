@@ -508,10 +508,10 @@ Includes: Mathematical foundations, proofs, comparisons, advanced topics.
 **Loading references**:
 ```python
 # To load reference files, use the Read tool with appropriate file path:
-# /path/to/shap/references/explainers.md
-# /path/to/shap/references/plots.md
-# /path/to/shap/references/workflows.md
-# /path/to/shap/references/theory.md
+# references/explainers.md
+# references/plots.md
+# references/workflows.md
+# references/theory.md
 ```
 
 ## Best Practices Summary

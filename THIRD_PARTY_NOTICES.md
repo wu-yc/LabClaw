@@ -33,7 +33,7 @@ For each skill below, the text in LabClaw matched a version in the original repo
 
 LabClaw changed these files after copying them:
 
-- **Paths to missing files** were corrected or removed in `general/pptx-posters`, `general/scientific-slides`, `general/venue-templates`, `literature/research-grants`, `med/neuropixels-analysis`, `pharma/fda-database`, `pharma/torch-geometric`, `visualization/plotly`, `bio/tooluniverse-gene-enrichment`, `pharma/tooluniverse-drug-repurposing` and `pharma/tooluniverse-network-pharmacology`.
+- **Paths to missing files** were corrected or removed in `general/peer-review`, `general/shap`, `visualization/scientific-visualization`, `literature/biorxiv-database`, `literature/clinicaltrials-database`, `bio/tooluniverse-gwas-drug-discovery`, `bio/tooluniverse-metabolomics`, `bio/tooluniverse-phylogenetics`, `bio/tooluniverse-protein-interactions`, `general/tooluniverse-statistical-modeling`, `general/pptx-posters`, `general/scientific-slides`, `general/venue-templates`, `literature/research-grants`, `med/neuropixels-analysis`, `pharma/fda-database`, `pharma/torch-geometric`, `visualization/plotly`, `bio/tooluniverse-gene-enrichment`, `pharma/tooluniverse-drug-repurposing` and `pharma/tooluniverse-network-pharmacology`.
 - **Names and descriptions** were corrected in `general/pymc`, `bio/tooluniverse-protein-interactions`, `bio/tooluniverse-single-cell` and `bio/tooluniverse-variant-analysis`. `pharma/torch_geometric` became `pharma/torch-geometric`.
 - **Script lookup** was changed in the 13 skills from yorkeccak/scientific-skills.
 - **A syntax error** was fixed in `bio/brenda-database/scripts/brenda_queries.py`.

@@ -219,7 +219,7 @@ mkdir -p figures
 
 1. **Copy the template:**
    ```bash
-   cp skills/pptx-posters/assets/poster_html_template.html poster.html
+   cp assets/poster_html_template.html poster.html
    ```
 
 2. **Update content:**

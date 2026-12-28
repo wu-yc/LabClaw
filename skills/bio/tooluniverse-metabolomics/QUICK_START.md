@@ -471,31 +471,6 @@ for i in range(0, len(all_metabolites), batch_size):
 
 ---
 
-## Testing Your Setup
-
-Run the included test suite to verify everything works:
-
-```bash
-cd skills/tooluniverse-metabolomics
-python test_skill.py
-```
-
-Expected output:
-```
-================================================================================
-METABOLOMICS SKILL TEST SUITE
-================================================================================
-✅ Test 1 PASSED: test1_metabolites.md
-✅ Test 2 PASSED: test2_study.md
-✅ Test 3 PASSED: test3_search.md
-✅ Test 4 PASSED: test4_comprehensive.md
-
-PASS RATE: 4/4 (100%)
-✅ ALL TESTS PASSED - Skill is ready to use!
-```
-
----
-
 ## Additional Resources
 
 - **ToolUniverse Documentation**: https://github.com/mims-harvard/ToolUniverse

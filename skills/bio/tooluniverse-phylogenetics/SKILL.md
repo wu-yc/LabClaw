@@ -408,7 +408,6 @@ tree_result = tu.tools.OpenTree_get_induced_subtree(ott_ids="770315,770319")
 tooluniverse-phylogenetics/
 ├── SKILL.md                           # This file (workflow orchestration)
 ├── QUICK_START.md                     # Quick reference
-├── test_phylogenetics.py             # Comprehensive test suite
 ├── references/
 │   ├── sequence_alignment.md         # Alignment analysis details
 │   ├── tree_building.md              # Tree construction methods

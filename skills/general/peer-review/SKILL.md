@@ -397,10 +397,11 @@ When reviewing scientific presentations (PowerPoint, Beamer, slide decks):
 **NEVER attempt to read presentation PDFs directly** - this causes buffer overflow errors and doesn't show visual formatting issues.
 
 **Required Process:**
-1. Convert PDF to images using Python:
+1. Convert the PDF to images with `pdftoppm` (from poppler-utils):
    ```bash
-   python skills/scientific-slides/scripts/pdf_to_images.py presentation.pdf review/slide --dpi 150
-   # Creates: review/slide-001.jpg, review/slide-002.jpg, etc.
+   mkdir -p review
+   pdftoppm -jpeg -r 150 presentation.pdf review/slide
+   # Creates one image per page, such as review/slide-01.jpg
    ```
 2. Read and inspect EACH slide image file sequentially
 3. Document issues with specific slide numbers

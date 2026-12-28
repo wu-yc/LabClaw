@@ -23,6 +23,10 @@ FRONTMATTER = re.compile(r"\A---\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|\Z)", re.S)
 BUNDLED = re.compile(
     r"(?<![\w/.\-}])(?:\./|\{baseDir\}/)?((?:references?|scripts|assets|test_data)/[\w./\-]*\.[A-Za-z]\w*)"
 )
+# Paths that only work inside another repository's layout, such as skills/<name>/... or scientific-packages/<name>/...
+REPO_LAYOUT = re.compile(r"(?<![\w/.\-])(?:skills|scientific-[a-z]+|document-skills)/[a-z][\w\-]*/[\w./\-]*")
+# Companion documents named in capitals, such as `REFERENCE.md`.
+COMPANION = re.compile(r"`([A-Z][A-Z_]+\.md)`")
 LINK = re.compile(r"\]\((?!https?:|mailto:|#)([^)\s#]+\.\w+)(?:#[^)\s]*)?\)")
 README_LINK = re.compile(r"\]\((skills/[^)\s]+)\)")
 # Files the skill tells the user to create in their own project, or files of another package.
@@ -70,6 +74,11 @@ def check_references(skill_dir):
                     continue
                 if not (skill_dir / target).exists() and not (doc.parent / target).exists():
                     problem(doc, f"line {number} points to {target}, which does not exist")
+            for target in REPO_LAYOUT.findall(line):
+                problem(doc, f"line {number} uses {target}, a path that depends on where skills are installed")
+            for target in set(COMPANION.findall(line)) - {"SKILL.md", "README.md"}:
+                if f"{skill_dir.name}:{target}" not in NOT_BUNDLED and not any(skill_dir.rglob(target)):
+                    problem(doc, f"line {number} names {target}, which does not exist")
 
 
 def check_scripts(skill_dir):

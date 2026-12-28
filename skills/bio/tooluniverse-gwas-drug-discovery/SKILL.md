@@ -571,6 +571,4 @@ This skill is designed for:
 ## Contact
 
 For questions, issues, or contributions:
-- GitHub: [ToolUniverse Repository]
-- Documentation: [skills/tooluniverse-gwas-drug-discovery/]
-- Email: tooluniverse@example.com
+- GitHub: [ToolUniverse repository](https://github.com/mims-harvard/ToolUniverse)

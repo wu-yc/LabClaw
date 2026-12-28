@@ -965,5 +965,4 @@ python scripts/extract_metadata.py \
 
 ---
 
-> **Extended Reference**: For detailed tool tables, examples, and templates, read `REFERENCE.md` in this skill directory.
-> The agent can access it via: `read skills/citation-management/REFERENCE.md`
+> **Extended Reference**: For detailed tool tables, examples, and templates, read the files in `references/` and `assets/` next to this file.

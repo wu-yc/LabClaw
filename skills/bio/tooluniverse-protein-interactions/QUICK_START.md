@@ -138,7 +138,6 @@ result = analyze_protein_network(
 - **Full docs**: See `SKILL.md`
 - **Implementation**: See `python_implementation.py`
 - **Known issues**: See `KNOWN_ISSUES.md`
-- **Bug report**: See `TOOLUNIVERSE_BUG_REPORT.md`
 
 ## Species IDs
 

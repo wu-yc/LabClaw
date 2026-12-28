@@ -486,7 +486,6 @@ tooluniverse-statistical-modeling/
 ├── QUICK_START.md                    # 8 quick examples
 ├── EXAMPLES.md                       # Legacy examples (kept for reference)
 ├── TOOLS_REFERENCE.md                # ToolUniverse tool catalog
-├── test_skill.py                     # Comprehensive test suite
 ├── references/
 │   ├── logistic_regression.md        # Detailed logistic examples
 │   ├── ordinal_logistic.md           # Ordinal logit guide
