@@ -34,11 +34,13 @@ Search across all major scientific literature databases (PubMed, arXiv, bioRxiv,
 
 The `scripts/search` commands in this documentation are relative to this skill's installation directory.
 
-Before running any command, locate the script using:
+`scripts/search` is in the same folder as this `SKILL.md`. Set its full path once, for example:
 
 ```bash
-LITERATURE_SCRIPT=$(find ~/.claude/plugins/cache -name "search" -path "*/literature-search/*/scripts/*" -type f 2>/dev/null | head -1)
+LITERATURE_SCRIPT="{baseDir}/scripts/search"
 ```
+
+`{baseDir}` is the folder that holds this `SKILL.md`. If your agent does not fill it in, write the path yourself.
 
 Then use the full path for all commands:
 ```bash

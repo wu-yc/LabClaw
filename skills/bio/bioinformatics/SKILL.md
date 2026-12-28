@@ -1,3 +1,8 @@
+---
+name: bioinformatics
+description: General bioinformatics workflows for RNA-seq, single-cell RNA-seq and GWAS, with key databases and file formats. Use when planning a genomics analysis or choosing among tools such as Scanpy, Seurat, DESeq2 and PLINK before opening a tool-specific skill.
+---
+
 # Bioinformatics Analysis
 
 ## Overview

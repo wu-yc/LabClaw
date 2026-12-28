@@ -1,3 +1,8 @@
+---
+name: protocol-writing
+description: Write clear, reproducible experimental protocols and Standard Operating Procedures (SOPs). Use when documenting a lab method, converting notes into a protocol or preparing an SOP.
+---
+
 # Protocol Writing — Reproducible Lab Protocols & SOPs
 
 ## Overview

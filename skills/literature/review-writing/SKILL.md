@@ -1,3 +1,8 @@
+---
+name: review-writing
+description: Write a review article section by section from an outline, from checking the outline to merging citations. Use when the user asks to write a literature review, including Chinese requests such as 写综述, 综述写作, 按大纲写 and 逐节写. Works with the academic-literature-search skill.
+---
+
 # Review Writing — 学术综述逐节写作方法论
 
 Use this skill when the user asks to write a literature review, review article, or 综述 based on an outline. Trigger keywords: "写综述", "write review", "综述写作", "按大纲写", "逐节写", "review section", "写第N节". This skill orchestrates the ENTIRE review writing process from outline to finished manuscript.

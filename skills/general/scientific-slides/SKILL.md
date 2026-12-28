@@ -503,21 +503,18 @@ python scripts/slides_to_pdf.py slides/*.png -o presentation.pdf
 
 **Best for**: Editable slides, custom designs, template-based workflows
 
-**Reference**: See `document-skills/pptx/SKILL.md` for complete documentation
-
 Use Nano Banana Pro with `--visual-only` to generate images, then build PPTX with text.
 
 **Key Resources**:
 - `assets/powerpoint_design_guide.md`: Complete PowerPoint design guide
-- PPTX skill's `html2pptx.md`: Programmatic creation workflow
-- PPTX skill's scripts: `rearrange.py`, `inventory.py`, `replace.py`, `thumbnail.py`
+- [python-pptx](https://python-pptx.readthedocs.io/): Create and edit .pptx files from Python
 
 **Workflow**:
 1. Generate visuals with `generate_slide_image.py --visual-only`
-2. Design HTML slides (for programmatic) or use templates
-3. Create presentation using html2pptx or template editing
+2. Choose a template, or design the slide layout
+3. Create the presentation with python-pptx or PptxGenJS
 4. Add generated images and text content
-5. Generate thumbnails for visual validation
+5. Convert to PDF, then to images, for visual validation
 6. Iterate based on visual inspection
 
 **Advantages**:
@@ -566,8 +563,8 @@ Implement iterative improvement through visual inspection. For complete workflow
 # Using the pdf_to_images script
 python scripts/pdf_to_images.py presentation.pdf review/slide --dpi 150
 
-# Or use pptx skill's thumbnail tool
-python ../document-skills/pptx/scripts/thumbnail.py presentation.pptx review/thumb
+# For a .pptx, convert it to PDF first
+soffice --headless --convert-to pdf presentation.pptx
 ```
 
 **Step 3: Systematic Inspection**
@@ -794,8 +791,8 @@ and discussion (slides 13-14) BEFORE creating slides.
 # Convert PDF to images
 python scripts/pdf_to_images.py presentation.pdf review/slides
 
-# Or create thumbnail grid
-python ../document-skills/pptx/scripts/thumbnail.py presentation.pptx review/grid
+# For a .pptx, convert it to PDF first
+soffice --headless --convert-to pdf presentation.pptx
 ```
 
 **Systematic Review**:
@@ -1031,14 +1028,6 @@ python scripts/pdf_to_images.py presentation.pdf output/slide --dpi 150
 # Adjustable DPI
 # Page range selection
 ```
-
-### PPTX Skill Scripts
-
-From `document-skills/pptx/scripts/`:
-- `thumbnail.py`: Create thumbnail grids
-- `rearrange.py`: Duplicate and reorder slides
-- `inventory.py`: Extract text content
-- `replace.py`: Update text programmatically
 
 ### External Tools
 

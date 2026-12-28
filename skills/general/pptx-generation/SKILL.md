@@ -1,3 +1,8 @@
+---
+name: pptx-generation
+description: Plan and build academic presentations (.pptx) for group meetings, thesis defenses, conference talks and posters. Use when the user asks for editable research slides, slide-by-slide outlines or a python-pptx deck.
+---
+
 # Academic Presentation Generation
 
 ## Overview

@@ -1,0 +1,23 @@
+name: Check skills
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install PyYAML
+      - run: python3 tools/check_skills.py
+      - name: Install every skill into an empty folder
+        run: |
+          ./install.sh --dest "$RUNNER_TEMP/skills"
+          test "$(find "$RUNNER_TEMP/skills" -name SKILL.md | wc -l)" -eq "$(find skills -name SKILL.md | wc -l)"

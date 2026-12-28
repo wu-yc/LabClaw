@@ -1,3 +1,8 @@
+---
+name: patent-drafting
+description: Draft patent applications for scientific inventions, covering claims, specification and prior art analysis. Use when turning a research result into a patent draft for review by a patent attorney.
+---
+
 # Patent Drafting — Intellectual Property Protection for Research
 
 ## Overview

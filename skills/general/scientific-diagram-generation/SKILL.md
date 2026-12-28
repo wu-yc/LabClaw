@@ -1,3 +1,8 @@
+---
+name: scientific-diagram-generation
+description: Generate mechanism diagrams, pathway illustrations and other scientific figures with a Gemini image model through the yunwu.ai relay (needs LLM_API_KEY). Use when the user asks for an AI-drawn scientific illustration.
+---
+
 # Scientific Diagram Generation
 
 AI-powered scientific illustration generation using Gemini Image models. Creates publication-quality mechanism diagrams, pathway illustrations, and scientific figures.

@@ -2,15 +2,15 @@
 
 <div align="center">
 
-**为 OpenClaw / LabOS 提供 240 个面向生物医学自主研究的生产级技能**
+**为 OpenClaw / LabOS 提供 225 个面向生物医学自主研究的生产级技能**
 
-[![Skills](https://img.shields.io/badge/skills-240-blue?style=flat-square)](skills/)
-[![Biology](https://img.shields.io/badge/🧬_biology-86-brightgreen?style=flat-square)](skills/bio/)
+[![Skills](https://img.shields.io/badge/skills-225-blue?style=flat-square)](skills/)
+[![Biology](https://img.shields.io/badge/🧬_biology-80-brightgreen?style=flat-square)](skills/bio/)
 [![Vision](https://img.shields.io/badge/👁️_vision-5-yellow?style=flat-square)](skills/vision/)
 [![Pharmacy](https://img.shields.io/badge/💊_pharmacy-36-blueviolet?style=flat-square)](skills/pharma/)
-[![Medicine](https://img.shields.io/badge/🏥_medicine-22-red?style=flat-square)](skills/med/)
-[![General](https://img.shields.io/badge/⚙️_general-54-orange?style=flat-square)](skills/general/)
-[![Literature](https://img.shields.io/badge/📚_literature-33-purple?style=flat-square)](skills/literature/)
+[![Medicine](https://img.shields.io/badge/🏥_medicine-20-red?style=flat-square)](skills/med/)
+[![General](https://img.shields.io/badge/⚙️_general-49-orange?style=flat-square)](skills/general/)
+[![Literature](https://img.shields.io/badge/📚_literature-31-purple?style=flat-square)](skills/literature/)
 [![Visualization](https://img.shields.io/badge/📊_visualization-4-cyan?style=flat-square)](skills/visualization/)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)](LICENSE)
 
@@ -25,7 +25,7 @@
 
 ## 项目简介
 
-LabClaw 将 **240 个生产级 `SKILL.md` 文件** 按照生物学、Vision/XR、药物发现、医学、数据科学、文献检索与科学可视化等方向进行组织，供 OpenClaw 兼容代理在生物医学研究中直接调用。每个技能都会告诉代理：**何时使用**、**如何调用**、以及**应该产出什么结果**。
+LabClaw 将 **225 个生产级 `SKILL.md` 文件** 按照生物学、Vision/XR、药物发现、医学、数据科学、文献检索与科学可视化等方向进行组织，供 OpenClaw 兼容代理在生物医学研究中直接调用。每个技能都会告诉代理：**何时使用**、**如何调用**、以及**应该产出什么结果**。
 
 这个仓库适合希望为代理提供可复用、可组合、面向研究任务的技能层的用户，而不是仅靠通用提示词完成复杂科研流程的场景。你可以把它当作完整的起始技能库，也可以只选用与你的实验室、项目或团队相关的部分。
 
@@ -33,12 +33,12 @@ LabClaw 将 **240 个生产级 `SKILL.md` 文件** 按照生物学、Vision/XR�
 
 | 领域 | 技能数 | 重点方向 |
 |------|------:|----------|
-| [🧬 Biology & Life Sciences](skills/bio/) | **86** | 生物信息学、单细胞、基因组学、蛋白质组学、多组学、数据库 |
+| [🧬 Biology & Life Sciences](skills/bio/) | **80** | 生物信息学、单细胞、基因组学、蛋白质组学、多组学、数据库 |
 | [👁️ Vision & XR](skills/vision/) | **5** | 手部追踪、3D姿态估计、图像分割、Egocentric视觉 |
 | [💊 Pharmacy & Drug Discovery](skills/pharma/) | **36** | 化学信息学、分子机器学习、对接、靶点研究、药理学、药物数据库 |
-| [🏥 Medical & Clinical](skills/med/) | **22** | 临床试验、精准医疗、肿瘤学、传染病、医学影像 |
-| [⚙️ General & Data Science](skills/general/) | **54** | 统计分析、机器学习、科学写作、质量控制 |
-| [📚 Literature & Search](skills/literature/) | **33** | 学术检索、生物医学数据库、多源发现、专利、基金、引文 |
+| [🏥 Medical & Clinical](skills/med/) | **20** | 临床试验、精准医疗、肿瘤学、传染病、医学影像 |
+| [⚙️ General & Data Science](skills/general/) | **49** | 统计分析、机器学习、科学写作、质量控制 |
+| [📚 Literature & Search](skills/literature/) | **31** | 学术检索、生物医学数据库、多源发现、专利、基金、引文 |
 | [📊 Visualization](skills/visualization/) | **4** | 科学可视化、matplotlib、seaborn、plotly、出版级图表 |
 
 ## 代表性工作流
@@ -47,18 +47,42 @@ LabClaw 将 **240 个生产级 `SKILL.md` 文件** 按照生物学、Vision/XR�
 |--------|----------|
 | 单细胞与空间组学 | [`anndata`](skills/bio/anndata/SKILL.md), [`scanpy`](skills/bio/scanpy/SKILL.md), [`tooluniverse-spatial-transcriptomics`](skills/bio/tooluniverse-spatial-transcriptomics/SKILL.md) |
 | 药物发现与分子设计 | [`rdkit`](skills/pharma/rdkit/SKILL.md), [`diffdock`](skills/pharma/diffdock/SKILL.md), [`tooluniverse-drug-repurposing`](skills/pharma/tooluniverse-drug-repurposing/SKILL.md) |
-| 临床与精准医疗 | [`clinical`](skills/med/clinical/SKILL.md), [`tooluniverse-precision-oncology`](skills/med/tooluniverse-precision-oncology/SKILL.md), [`clinicaltrials-database`](skills/med/clinicaltrials-database/SKILL.md) |
+| 临床与精准医疗 | [`clinical`](skills/med/clinical/SKILL.md), [`tooluniverse-precision-oncology`](skills/med/tooluniverse-precision-oncology/SKILL.md), [`clinicaltrials-database`](skills/literature/clinicaltrials-database/SKILL.md) |
 | 统计分析、机器学习与图形生成 | [`statistics`](skills/general/statistics/SKILL.md), [`scikit-learn`](skills/general/scikit-learn/SKILL.md), [`scientific-visualization`](skills/visualization/scientific-visualization/SKILL.md) |
 | 文献综述与科研写作 | [`pubmed-search`](skills/literature/pubmed-search/SKILL.md), [`citation-management`](skills/literature/citation-management/SKILL.md), [`scientific-writing`](skills/literature/scientific-writing/SKILL.md) |
 
-## 3秒快速开始
+## 安装
 
-复制下面的消息给OpenClaw:
-```bash
+**让代理安装。** 把下面的消息发给 OpenClaw：
+
+```text
 install https://github.com/wu-yc/LabClaw
 ```
+
 <p align="center"> <img src="./install_demo.gif" alt="Install Demo" width="30%"> </p>
 
+**或者用脚本安装。** 写上需要的领域；不写则安装全部 225 个技能：
+
+```bash
+git clone --depth 1 https://github.com/wu-yc/LabClaw.git
+cd LabClaw
+./install.sh bio literature
+```
+
+技能会装到 `~/.openclaw/workspace/skills`。用 Claude Code 时加上 `--dest ~/.claude/skills`。更新时先运行 `git pull`，再在原命令后加 `--force`。装好后新开一个会话。
+
+> [!IMPORTANT]
+> OpenClaw 默认从一个文件夹最多加载 200 个技能，最多向模型展示 150 个，所以全部安装会超出上限。请只装用得到的领域，或者调高上限：
+>
+> ```bash
+> openclaw config set skills.limits.maxSkillsLoadedPerSource 400
+> openclaw config set skills.limits.maxSkillsInPrompt 400
+> openclaw config set skills.limits.maxSkillsPromptChars 120000
+> ```
+>
+> 最后一项会让每次请求变长，最多增加 12 万个字符。
+
+部分技能需要自己的密钥或程序，例如 13 个 Valyu `*-search` 技能需要 `VALYU_API_KEY`。具体要求写在各自的 `SKILL.md` 里。
 
 ## 仓库结构
 
@@ -66,13 +90,17 @@ install https://github.com/wu-yc/LabClaw
 LabClaw/
 ├── README.md
 ├── README.zh-CN.md
+├── install.sh
+├── LICENSE
+├── THIRD_PARTY_NOTICES.md
+├── tools/            # 检查脚本
 └── skills/
-    ├── bio/          # 86 个技能：基因组学、蛋白质组学、单细胞、系统生物学、数据库
+    ├── bio/          # 80 个技能：基因组学、蛋白质组学、单细胞、系统生物学、数据库
     ├── vision/       # 5 个技能：手部追踪、3D姿态、分割、Egocentric视觉
     ├── pharma/       # 36 个技能：化学信息学、分子对接、靶点发现、药理学
-    ├── med/          # 22 个技能：临床研究、精准医疗、肿瘤学、影像
-    ├── general/      # 54 个技能：统计、机器学习、写作、可复现性、质量控制
-    ├── literature/   # 33 个技能：检索、数据库、基金、专利、引文
+    ├── med/          # 20 个技能：临床研究、精准医疗、肿瘤学、影像
+    ├── general/      # 49 个技能：统计、机器学习、写作、可复现性、质量控制
+    ├── literature/   # 31 个技能：检索、数据库、基金、专利、引文
     └── visualization/ # 4 个技能：科学可视化、matplotlib、seaborn、plotly
 ```
 
@@ -85,6 +113,8 @@ LabClaw/
 | [`openclaw/openclaw`](https://github.com/openclaw/openclaw) | 这是承载技能运行的主平台。LabClaw 的目录结构与使用方式就是围绕 OpenClaw 的 skills platform、onboarding 流程与 agent workspace 模型设计的。 |
 | [`mims-harvard/ToolUniverse`](https://github.com/mims-harvard/ToolUniverse) | 一个面向 AI scientist 的大型工具生态。LabClaw 在组学、药物研究、临床和文献工作流中包含了大量 `tooluniverse-*` 技能。 |
 | [`snap-stanford/Biomni`](https://github.com/snap-stanford/Biomni) | 一个互补的生物医学 AI 代理项目。LabClaw 已经提供 `biomni` 技能，因此 Biomni 是理解相关能力边界和生态定位时非常自然的参考仓库。 |
+| [`K-Dense-AI/claude-scientific-skills`](https://github.com/K-Dense-AI/claude-scientific-skills) | Claude Scientific Skills。LabClaw 中一半以上的技能来自这个项目。 |
+| [`yorkeccak/scientific-skills`](https://github.com/yorkeccak/scientific-skills) | Valyu 的科研检索技能，即 LabClaw 中的 13 个 `*-search` 技能。 |
 
 ## 技能目录
 
@@ -94,11 +124,11 @@ LabClaw/
 ---
 
 <details>
-<summary><strong>🧬 Biology & Life Sciences（生命科学与生物学） — 86 个技能</strong></summary>
+<summary><strong>🧬 Biology & Life Sciences（生命科学与生物学） — 66 个技能</strong></summary>
 
 > 面向基因组学、转录组学、蛋白质组学、单细胞分析、结构生物学、系统生物学与实验自动化的工具。
 
-**86 个技能** &nbsp;·&nbsp; [`skills/bio/`](skills/bio/)
+**66 个技能** &nbsp;·&nbsp; [`skills/bio/`](skills/bio/)
 
 #### 生物信息学基础
 
@@ -204,11 +234,11 @@ LabClaw/
 </details>
 
 <details>
-<summary><strong>🤖 LabOS & Laboratory Automation（实验室自动化） — 7 个技能</strong></summary>
+<summary><strong>🤖 LabOS & Laboratory Automation（实验室自动化） — 14 个技能</strong></summary>
 
 > 面向实验室机器人、LIMS/ELN系统、云平台与科学协议管理的工具。优化用于 Stanford LabOS 工作流与自动化实验室研究。
 
-**7 个技能** &nbsp;·&nbsp; [`skills/labos/`](skills/labos/)
+**14 个技能** &nbsp;·&nbsp; [`skills/bio/`](skills/bio/)
 
 #### 实验室机器人与自动化
 
@@ -237,6 +267,18 @@ LabClaw/
 |-------|-------------|
 | [`protocolsio-integration`](skills/bio/protocolsio-integration/SKILL.md) | Integration with protocols.io API for managing scientific protocols. This skill should be used when working with protoco... |
 
+#### 第一视角视频与实验指导
+
+| 技能 | 说明 |
+|-------|-------------|
+| [`protocol_video_matching`](skills/bio/protocol_video_matching/SKILL.md) | 把第一视角实验视频与实验方案逐步比对，标出漏做、顺序错误或参数不符的步骤。 |
+| [`realtime_protocol_guidance_prompts`](skills/bio/realtime_protocol_guidance_prompts/SKILL.md) | 根据当前画面和方案进度，给出下一步操作的简短提示。 |
+| [`detect_common_wetlab_errors`](skills/bio/detect_common_wetlab_errors/SKILL.md) | 在视频中发现常见湿实验错误，并给出纠正建议。 |
+| [`egocentric_view_to_structured_log`](skills/bio/egocentric_view_to_structured_log/SKILL.md) | 把第一视角实验视频转成带时间戳的结构化实验记录。 |
+| [`extract_experiment_data_from_video`](skills/bio/extract_experiment_data_from_video/SKILL.md) | 从实验视频中读取体积、颜色和仪器读数等数据。 |
+| [`analyze_lab_video_cell_behavior`](skills/bio/analyze_lab_video_cell_behavior/SKILL.md) | 分析显微视频中的细胞行为，例如迁移、分裂和生长。 |
+| [`robot_protocol_step_generator`](skills/bio/robot_protocol_step_generator/SKILL.md) | 把实验方案转成实验室机器人的分步指令。 |
+
 </details>
 
 <details>
@@ -250,21 +292,21 @@ LabClaw/
 
 | 技能 | 说明 |
 |-------|-------------|
-| [`handtracking`](skills/vision/handtracking/SKILL.md) | 实时Egocentric视频手部检测（victordibia/handtracking）。输出手部边界框，专门在EgoHands数据集上训练。轻量级快速，适用于第一人称视角应用。 |
-| [`hands-3d-pose`](skills/vision/hands-3d-pose/SKILL.md) | 高质量Egocentric视频3D手部姿态估计（ECCV 2024）。提供3D关节关键点和骨骼可视化投影到2D。针对日常Egocentric活动优化，精度领先。 |
+| [`handtracking`](skills/vision/handtracking/SKILL.md) | 用 victordibia/handtracking 检测第一视角图像和视频中的手。逐帧输出检测框和分数，CPU 即可运行，自带可直接运行的脚本。 |
+| [`hands-3d-pose`](skills/vision/hands-3d-pose/SKILL.md) | 用 WildHands（ECCV 2024）或 HaMeR 从单张第一视角图像估计 3D 手部姿态和网格。需要 NVIDIA GPU。 |
 
 #### 分割与分析
 
 | 技能 | 说明 |
 |-------|-------------|
-| [`egohos-segmentation`](skills/vision/egohos-segmentation/SKILL.md) | Egocentric手物分割（EgoHOS）- Egocentric视频中的手和物体像素级分割。专门针对手物交互场景，提供像素级精确掩码。 |
+| [`egohos-segmentation`](skills/vision/egohos-segmentation/SKILL.md) | 用 EgoHOS（ECCV 2022）分割左手、右手、接触边界和被接触物体。需要 NVIDIA GPU。 |
 
 #### 多视角3D追踪
 
 | 技能 | 说明 |
 |-------|-------------|
-| [`hot3d`](skills/vision/hot3d/SKILL.md) | Meta Facebook HOT3D数据集 - Aria/Quest智能眼镜的多视角Egocentric手物3D追踪。最先进的多视角3D手部姿态、物体姿态和手物交互追踪，毫米级精度。 |
-| [`hand-tracking-toolkit`](skills/vision/hand-tracking-toolkit/SKILL.md) | Facebook Research手部追踪评估与可视化工具集。支持加载HOT3D数据、计算指标（PA-MPJPE、AUC）、可视化3D姿态投影和生成追踪评估报告。 |
+| [`hot3d`](skills/vision/hot3d/SKILL.md) | 下载、查看和读取 HOT3D：Meta 发布的第一视角数据集，含 Aria 和 Quest 3 录制的手与物体 3D 真值。 |
+| [`hand-tracking-toolkit`](skills/vision/hand-tracking-toolkit/SKILL.md) | 用 Meta 的评测工具包读取 UmeTrack 和 HOT3D 数据、绘制手部并给预测打分（MPJPE、PCK-AUC）。 |
 
 </details>
 
@@ -292,7 +334,7 @@ LabClaw/
 | 技能 | 说明 |
 |-------|-------------|
 | [`pytdc`](skills/pharma/pytdc/SKILL.md) | Therapeutics Data Commons. AI-ready drug discovery datasets (ADME, toxicity, DTI), benchmarks, scaffold splits, molecula... |
-| [`torch_geometric`](skills/pharma/torch_geometric/SKILL.md) | Graph Neural Networks (PyG). Node/graph classification, link prediction, GCN, GAT, GraphSAGE, heterogeneous graphs, mole... |
+| [`torch-geometric`](skills/pharma/torch-geometric/SKILL.md) | Graph Neural Networks (PyG). Node/graph classification, link prediction, GCN, GAT, GraphSAGE, heterogeneous graphs, mole... |
 | [`torchdrug`](skills/pharma/torchdrug/SKILL.md) | PyTorch-native graph neural networks for molecules and proteins. Use when building custom GNN architectures for drug dis... |
 
 #### 分子对接与蛋白治疗
@@ -344,11 +386,11 @@ LabClaw/
 </details>
 
 <details>
-<summary><strong>🏥 Medical & Clinical（医学与临床） — 22 个技能</strong></summary>
+<summary><strong>🏥 Medical & Clinical（医学与临床） — 20 个技能</strong></summary>
 
 > 面向临床研究、精准医疗、肿瘤学、传染病与医学影像的工具。
 
-**22 个技能** &nbsp;·&nbsp; [`skills/med/`](skills/med/)
+**20 个技能** &nbsp;·&nbsp; [`skills/med/`](skills/med/)
 
 #### 临床研究与试验
 
@@ -388,11 +430,11 @@ LabClaw/
 </details>
 
 <details>
-<summary><strong>⚙️ General & Data Science（通用与数据科学） — 54 个技能</strong></summary>
+<summary><strong>⚙️ General & Data Science（通用与数据科学） — 49 个技能</strong></summary>
 
 > 面向统计分析、机器学习、数据管理、可视化与科学写作的通用工具。
 
-**54 个技能** &nbsp;·&nbsp; [`skills/general/`](skills/general/)
+**49 个技能** &nbsp;·&nbsp; [`skills/general/`](skills/general/)
 
 #### 统计学与数学建模
 
@@ -438,11 +480,7 @@ LabClaw/
 
 | 技能 | 说明 |
 |-------|-------------|
-| [`matplotlib`](skills/general/matplotlib/SKILL.md) | Low-level plotting library for full customization. Use when you need fine-grained control over every plot element, creat... |
-| [`plotly`](skills/general/plotly/SKILL.md) | Interactive visualization library. Use when you need hover info, zoom, pan, or web-embeddable charts. Best for dashboard... |
 | [`scientific-diagram-generation`](skills/general/scientific-diagram-generation/SKILL.md) | AI-powered scientific illustration generation using Gemini Image models. Creates publication-quality mechanism diagrams,... |
-| [`scientific-visualization`](skills/general/scientific-visualization/SKILL.md) | Meta-skill for publication-ready figures. Use when creating journal submission figures requiring multi-panel layouts, si... |
-| [`seaborn`](skills/general/seaborn/SKILL.md) | Statistical visualization with pandas integration. Use for quick exploration of distributions, relationships, and catego... |
 | [`visualization`](skills/general/visualization/SKILL.md) | Publication-quality scientific figure generation. GENERAL: language-agnostic (R, Python, Julia, or any tool). |
 
 #### 科学写作与展示
@@ -461,7 +499,6 @@ LabClaw/
 | [`scientific-brainstorming`](skills/general/scientific-brainstorming/SKILL.md) | Creative research ideation and exploration. Use for open-ended brainstorming sessions, exploring interdisciplinary conne... |
 | [`scientific-critical-thinking`](skills/general/scientific-critical-thinking/SKILL.md) | Evaluate scientific claims and evidence quality. Use for assessing experimental design validity, identifying biases and ... |
 | [`scientific-slides`](skills/general/scientific-slides/SKILL.md) | Build slide decks and presentations for research talks. Use this for making PowerPoint slides, conference presentations,... |
-| [`scientific-writing`](skills/general/scientific-writing/SKILL.md) | Core skill for the deep research and writing tool. Write scientific manuscripts in full paragraphs (never bullet points)... |
 | [`venue-templates`](skills/general/venue-templates/SKILL.md) | Access comprehensive LaTeX templates, formatting requirements, and submission guidelines for major scientific publicatio... |
 | [`writing`](skills/general/writing/SKILL.md) | Scientific manuscript writing across all formats, fields, and journals. |
 
@@ -472,14 +509,41 @@ LabClaw/
 | [`patent-drafting`](skills/general/patent-drafting/SKILL.md) | Draft patent applications for scientific inventions, covering claims, specification, and prior art analysis. |
 | [`regulatory-submission`](skills/general/regulatory-submission/SKILL.md) | Prepare regulatory submissions for drugs, biologics, devices, and diagnostics. |
 
+#### LabOS 数据与报告
+
+| 技能 | 说明 |
+|-------|-------------|
+| [`voice_command_to_skill`](skills/general/voice_command_to_skill/SKILL.md) | 把语音指令对应到合适的 LabClaw 技能和参数。 |
+| [`generate_cell_analysis_charts`](skills/general/generate_cell_analysis_charts/SKILL.md) | 根据细胞分析结果生成图表。 |
+| [`export_experiment_data_to_excel`](skills/general/export_experiment_data_to_excel/SKILL.md) | 把实验数据导出为带单位和注释的 Excel。 |
+| [`generate_scientific_method_section`](skills/general/generate_scientific_method_section/SKILL.md) | 根据执行记录和实验方案撰写 Methods 部分。 |
+| [`generate_double_column_pdf_report`](skills/general/generate_double_column_pdf_report/SKILL.md) | 生成期刊论文风格的双栏 PDF 报告。 |
+| [`gaussian_splatting_scene_description`](skills/general/gaussian_splatting_scene_description/SKILL.md) | 描述用 3D Gaussian Splatting 采集的实验室场景。 |
+
 </details>
 
 <details>
-<summary><strong>📚 Literature & Search（文献与检索） — 33 个技能</strong></summary>
+<summary><strong>📊 Visualization（可视化） — 4 个技能</strong></summary>
+
+> 用于制作发表级图表的绘图工具。
+
+**4 个技能** &nbsp;·&nbsp; [`skills/visualization/`](skills/visualization/)
+
+| 技能 | 说明 |
+|-------|-------------|
+| [`matplotlib`](skills/visualization/matplotlib/SKILL.md) | Low-level plotting library for full customization. Use when you need fine-grained control over every plot element, creat... |
+| [`plotly`](skills/visualization/plotly/SKILL.md) | Interactive visualization library. Use when you need hover info, zoom, pan, or web-embeddable charts. Best for dashboard... |
+| [`scientific-visualization`](skills/visualization/scientific-visualization/SKILL.md) | Meta-skill for publication-ready figures. Use when creating journal submission figures requiring multi-panel layouts, si... |
+| [`seaborn`](skills/visualization/seaborn/SKILL.md) | Statistical visualization with pandas integration. Use for quick exploration of distributions, relationships, and catego... |
+
+</details>
+
+<details>
+<summary><strong>📚 Literature & Search（文献与检索） — 31 个技能</strong></summary>
 
 > 面向学术检索、数据库查询、引文管理与综述写作的工具。
 
-**33 个技能** &nbsp;·&nbsp; [`skills/literature/`](skills/literature/)
+**31 个技能** &nbsp;·&nbsp; [`skills/literature/`](skills/literature/)
 
 #### 生物医学文献检索
 
@@ -492,6 +556,7 @@ LabClaw/
 | [`literature`](skills/literature/literature/SKILL.md) | Comprehensive academic literature search and synthesis across 15+ sources. |
 | [`literature-review`](skills/literature/literature-review/SKILL.md) | Conduct comprehensive, systematic literature reviews using multiple academic databases (PubMed, arXiv, bioRxiv, Semantic... |
 | [`literature-search`](skills/literature/literature-search/SKILL.md) | Comprehensive scientific literature search across PubMed, arXiv, bioRxiv, medRxiv. Natural language queries powered by V... |
+| [`literature_to_hypothesis`](skills/literature/literature_to_hypothesis/SKILL.md) | 把文献检索结果转成可检验的假设。 |
 | [`medrxiv-search`](skills/literature/medrxiv-search/SKILL.md) | Search medRxiv medical preprints with natural language queries. Powered by Valyu semantic search. |
 | [`pubmed-database`](skills/literature/pubmed-database/SKILL.md) | Direct REST API access to PubMed. Advanced Boolean/MeSH queries, E-utilities API, batch processing, citation management.... |
 | [`pubmed-search`](skills/literature/pubmed-search/SKILL.md) | Search PubMed biomedical literature with natural language queries powered by Valyu semantic search. Full-text access, in... |
@@ -527,6 +592,7 @@ LabClaw/
 | [`citation-management`](skills/literature/citation-management/SKILL.md) | Comprehensive citation management for academic research. Search Google Scholar and PubMed for papers, extract accurate m... |
 | [`patents-search`](skills/literature/patents-search/SKILL.md) | Search global patents with natural language queries. Prior art, patent landscapes, and innovation tracking via Valyu. |
 | [`research-grants`](skills/literature/research-grants/SKILL.md) | Write competitive research proposals for NSF, NIH, DOE, DARPA, and Taiwan NSTC. Agency-specific formatting, review crite... |
+| [`scientific-writing`](skills/literature/scientific-writing/SKILL.md) | Write scientific manuscripts in full paragraphs: outlines first, then prose, with IMRAD structure, citations (APA/AMA/Vancouver), figures and reporting guidelines (CONSORT/STROBE/PRISMA). |
 | [`review-writing`](skills/literature/review-writing/SKILL.md) | Use this skill when the user asks to write a literature review, review article, or 综述 based on an outline. Trigger keywo... |
 | [`uspto-database`](skills/literature/uspto-database/SKILL.md) | Access USPTO APIs for patent/trademark searches, examination history (PEDS), assignments, citations, office actions, TSD... |
 
@@ -536,10 +602,23 @@ LabClaw/
 
 ## `SKILL.md` 结构
 
-每个 `SKILL.md` 基本遵循统一结构：
+每个技能是一个文件夹，里面有一个 `SKILL.md`。开头的两个字段必填：没有 `description` 的技能会被代理跳过。
 
 ```markdown
+---
+name: my-skill            # 与文件夹同名
+description: 做什么、什么时候用，不超过 1024 个字符。
+---
+
 # Skill Name
+## Overview        — 这个技能解决什么问题
+## When to Use     — 触发条件与适用场景
+## Key Capabilities — 关键能力、工具、API 与参数
+## Usage Examples  — 典型用法与工作流示例
+```
+
+修改后运行 `python3 tools/check_skills.py`（需要 PyYAML）。它会检查每个技能能否加载、名称是否重复、引用的文件是否存在，以及两份 README 是否同步。每次推送时 GitHub 也会运行同样的检查。
+
 ## Overview        — 这个技能解决什么问题
 ## When to Use     — 触发条件与适用场景
 ## Key Capabilities — 关键能力、工具、API 与参数
@@ -552,4 +631,4 @@ Skills curated by Yingcheng (Charles) Wu at Le Cong Lab of Stanford & Mengdi Wan
 
 ## License
 
-[MIT License](LICENSE)
+[MIT License](LICENSE)。部分技能来自其他开源项目，各自保留原许可证，见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

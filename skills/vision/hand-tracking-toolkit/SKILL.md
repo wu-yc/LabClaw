@@ -1,202 +1,84 @@
 ---
 name: hand-tracking-toolkit
-description: Facebook Research Hand Tracking Challenge Toolkit - evaluation and visualization tools for 3D hand tracking. Supports loading HOT3D data, computing metrics (PA-MPJPE, AUC, etc.), visualizing 3D pose projections, and generating tracking evaluation reports. Essential for benchmarking hand tracking algorithms.
-license: Apache 2.0
+description: Load UmeTrack and HOT3D hand tracking data, draw hand keypoints and meshes, and score predictions with Meta's hand_tracking_toolkit. Computes the metrics of the Multiview Egocentric Hand Tracking Challenge (MPJPE, PCK-AUC). Use to benchmark a hand tracker, not to run one.
+license: Apache-2.0
 metadata:
-    skill-author: K-Dense Inc.
+    skill-author: LabClaw / LabOS Contributors
     original-repo: https://github.com/facebookresearch/hand_tracking_toolkit
-    organization: Meta Facebook Research
     skill-category: Computer Vision / Evaluation
-    tags: [hand-tracking, evaluation, metrics, visualization, benchmarking, hot3d]
 ---
 
-# Hand Tracking Toolkit - Evaluation & Visualization
+# Hand tracking evaluation toolkit
 
-## Overview
+[facebookresearch/hand_tracking_toolkit](https://github.com/facebookresearch/hand_tracking_toolkit) loads two datasets, draws hands and computes challenge metrics. It does not predict poses.
 
-Comprehensive toolkit from Meta Facebook Research for evaluating and visualizing 3D hand tracking systems. Provides standardized metrics, visualization tools, and data loaders for the HOT3D dataset. Essential for researchers developing and benchmarking hand tracking algorithms on multi-view egocentric data.
-
-**Use this for**: Evaluating hand tracking performance, generating evaluation reports, visualizing 3D predictions vs ground truth.
-
-## When to Use This Skill
-
-Use when you need to:
-- **Evaluate** hand tracking algorithms with standard metrics
-- **Visualize** 3D hand pose predictions and ground truth
-- **Benchmark** on HOT3D dataset
-- **Generate** evaluation reports and leaderboards
-- **Compare** different tracking methods
-- **Debug** hand tracking predictions
-
-## Core Capabilities
-
-### 1. Standard Metrics
-
-Compute widely-used hand tracking metrics:
-- **PA-MPJPE**: Per-vertex Mean Per Joint Position Error (aligned)
-- **MPJPE**: Mean Per Joint Position Error
-- **AUC**: Area Under Curve for error thresholds
-- **PCK**: Percentage of Correct Keypoints
-- **Mesh error**: Surface-to-surface distance
-
-### 2. Visualization Tools
-
-Rich visualization options:
-- 3D skeleton plots
-- Multi-view projections
-- Error heatmaps
-- Trajectory visualizations
-- Side-by-side comparisons
-
-### 3. Data Loaders
-
-Easy data loading:
-- HOT3D dataset sequences
-- Ground truth annotations
-- Prediction format standardization
-- Batch processing support
-
-## Quick Start
+## Setup
 
 ```bash
-# Clone repository
 git clone https://github.com/facebookresearch/hand_tracking_toolkit.git
 cd hand_tracking_toolkit
-
-# Install
-pip install -r requirements.txt
-
-# Run evaluation
-python evaluate.py \
-    --predictions path/to/predictions.pkl \
-    --ground_truth path/to/hot3d/sequence \
-    --output_dir ./results
-
-# Generate visualizations
-python visualize.py \
-    --predictions path/to/predictions.pkl \
-    --ground_truth path/to/hot3d/sequence \
-    --output visualizations.png
+pip install .
+pip install git+https://github.com/vchoutas/smplx.git git+https://github.com/mattloper/chumpy
 ```
 
-## Usage Examples
+`smplx`, `chumpy` and the MANO files have their own licences. The user downloads `MANO_LEFT.pkl` and `MANO_RIGHT.pkl` from [mano.is.tue.mpg.de](https://mano.is.tue.mpg.de/) after accepting its licence.
 
-### Example 1: Evaluate Predictions
+Data, both on Hugging Face as one tar file per sequence: [UmeTrack](https://huggingface.co/datasets/facebook/hand_tracking_challenge_umetrack/tree/main) and [HOT3D-Clips](https://huggingface.co/datasets/bop-benchmark/hot3d).
 
-```python
-from toolkit import Evaluator
-import pickle
-
-# Load predictions
-with open('predictions.pkl', 'rb') as f:
-    predictions = pickle.load(f)
-
-# Load ground truth
-evaluator = Evaluator()
-evaluator.load_ground_truth('path/to/hot3d_sequence')
-
-# Compute metrics
-metrics = evaluator.evaluate(predictions)
-
-print(f"PA-MPJPE: {metrics['pa_mpjpe']:.2f} mm")
-print(f"AUC: {metrics['auc']:.3f}")
-print(f"PCK@0.1: {metrics['pck_01']*100:.1f}%")
-```
-
-### Example 2: Visualize Results
+## Load and draw hand crops
 
 ```python
-from toolkit import Visualizer
+import cv2
+from hand_tracking_toolkit.dataset import build_hand_dataset
+from hand_tracking_toolkit.hand_models.mano_hand_model import MANOHandModel
+from hand_tracking_toolkit.visualization import visualize_hand_crop_data
 
-viz = Visualizer()
-
-# Load data
-viz.load_predictions('predictions.pkl')
-viz.load_ground_truth('ground_truth_path')
-
-# Create visualization
-fig = viz.plot_3d_skeleton(
-    frame_id=100,
-    show_pred=True,
-    show_gt=True,
-    show_errors=True
+mano = MANOHandModel("/path/to/mano/folder")
+dataset = build_hand_dataset(
+    "/path/to/dataset/root",
+    ["sequence0000"],
+    load_monochrome=True,
+    load_rgb=True,
+    output_crops=True,
+    crop_size=128,
 )
-
-fig.savefig('comparison_3d.png')
+for i, sample in enumerate(dataset):
+    image = visualize_hand_crop_data(
+        sample, mano, visualize_mesh=True, visualize_keypoints=True, pose_type="umetrack"
+    )
+    cv2.imwrite(f"crop_{i:05d}.png", image)
+    if i == 20:
+        break
 ```
 
-### Example 3: Generate Report
+Prefer the UmeTrack annotations for training: the MANO ones were fitted to them and are slightly less accurate.
 
-```python
-from toolkit import ReportGenerator
+## Score predictions
 
-report = ReportGenerator()
-report.load_evaluation_results('results.json')
+Pose predictions are a JSON list with one entry per hand per frame:
 
-# Generate PDF report
-report.generate_pdf(
-    output_path='evaluation_report.pdf',
-    include_plots=True,
-    include_per_joint_errors=True
-)
+```json
+[{"sequence_name": "sequence0000", "frame_id": 0, "pose": [], "wrist_xform": [], "hand_side": 0}]
 ```
 
-## Supported Formats
+`pose` holds the MANO pose parameters and `hand_side` is 0 for left and 1 for right. `hand_tracking_toolkit/submissions.py` has functions that write this file. For UmeTrack include every frame, for HOT3D every 10th frame (0, 10, 20, ...).
 
-**Prediction format**:
-```python
-predictions = {
-    'sequence_id': 'seq001',
-    'frames': [
-        {
-            'frame_id': 0,
-            'left_hand': np.array((21, 3)),  # 21 joints x 3 coords
-            'right_hand': np.array((21, 3)),
-            'confidence': np.array(21),
-        },
-        # ... more frames
-    ]
-}
+There is no public validation set, so hold out some training sequences as one:
+
+```bash
+python3 scripts/write_annotations_files.py --input-dir /path/to/heldout/umetrack --output-dir gt
+cd gt
+for f in *.json; do mv "$f" "${f%.*}_umetrack.json"; done
+tar -czf gt.tar.gz gt*.json /path/to/mano/folder
+cd ..
+
+tar -czf pose_submission.tar.gz result_pose_umetrack.json
+python3 scripts/run_evaluation.py \
+    --test-annotation-file gt/gt.tar.gz \
+    --user-submission-file pose_submission.tar.gz \
+    --phase-codename pose_estimation
 ```
 
-## Metrics Reference
+Use `--phase-codename shape_estimation` with `result_shape_umetrack.json` for hand shape. The metric functions, such as `compute_mpjpe` and `compute_pck_auc`, are in `hand_tracking_toolkit/metrics.py`.
 
-| Metric | Description | Lower is Better |
-|--------|-------------|-----------------|
-| MPJPE | Mean per-joint position error (mm) | ✓ |
-| PA-MPJPE | Aligned MPJPE (procrustes) | ✓ |
-| AUC | Area under error threshold curve | ✗ |
-| PCK | % keypoints within threshold | ✗ |
-
-## Integration
-
-Works with:
-- **hot3d**: Primary dataset
-- **Custom trackers**: Convert predictions to supported format
-- **Visualization tools**: Matplotlib, Plotly, Open3D
-
-## Best Practices
-
-1. **Standardize** predictions to required format
-2. **Use multiple metrics** for comprehensive evaluation
-3. **Visualize** errors to understand failure modes
-4. **Report** per-joint errors for detailed analysis
-5. **Cross-validate** on multiple sequences
-
-## Requirements
-
-- Python 3.8+
-- NumPy, SciPy
-- Matplotlib (for plotting)
-- Open3D (for 3D visualization)
-- PyTorch (optional, for loading models)
-
-## References
-
-- GitHub: https://github.com/facebookresearch/hand_tracking_toolkit
-- HOT3D: https://facebookresearch.github.io/hot3d
-- Challenge: https://eval.ai/web/challenges/challenge-page/...
-
-## License
-
-Apache 2.0
+When you report a score, give the dataset, the held-out sequences, the number of frames and whether hand shape was given or estimated.

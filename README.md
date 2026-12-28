@@ -3,18 +3,18 @@
 <div align="center">
 
 <p align="center">
-  <img src="Weixin Image_20260308180016_466_6307.png" alt="LabClaw Logo" width="100">
+  <img src="logo.png" alt="LabClaw Logo" width="100">
 </p>
 
 **Powering dry-lab reasoning, protocol composition, and agentic workflows to close the loop with LabOS XR/wet-lab execution.**
 
-[![Skills](https://img.shields.io/badge/skills-240-blue?style=flat-square)](skills/)
-[![Biology](https://img.shields.io/badge/🧬_biology-86-brightgreen?style=flat-square)](skills/bio/)
+[![Skills](https://img.shields.io/badge/skills-225-blue?style=flat-square)](skills/)
+[![Biology](https://img.shields.io/badge/🧬_biology-80-brightgreen?style=flat-square)](skills/bio/)
 [![Vision](https://img.shields.io/badge/👁️_vision-5-yellow?style=flat-square)](skills/vision/)
 [![Pharmacy](https://img.shields.io/badge/💊_pharmacy-36-blueviolet?style=flat-square)](skills/pharma/)
-[![Medicine](https://img.shields.io/badge/🏥_medicine-22-red?style=flat-square)](skills/med/)
-[![General](https://img.shields.io/badge/⚙️_general-54-orange?style=flat-square)](skills/general/)
-[![Literature](https://img.shields.io/badge/📚_literature-33-purple?style=flat-square)](skills/literature/)
+[![Medicine](https://img.shields.io/badge/🏥_medicine-20-red?style=flat-square)](skills/med/)
+[![General](https://img.shields.io/badge/⚙️_general-49-orange?style=flat-square)](skills/general/)
+[![Literature](https://img.shields.io/badge/📚_literature-31-purple?style=flat-square)](skills/literature/)
 [![Visualization](https://img.shields.io/badge/📊_visualization-4-cyan?style=flat-square)](skills/visualization/)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)](LICENSE)
 
@@ -38,7 +38,7 @@ LabClaw is a skill library, not a monolithic software package. You can install t
 
 ## Overview
 
-LabClaw packages **240 production-ready `SKILL.md` files** for biomedical AI workflows across biology, lab automation, vision/XR, drug discovery, medicine, data science, literature research, and scientific visualization. Each skill teaches an OpenClaw-compatible agent **when** to use a tool, **how** to call it, and **what kind of output** to produce.
+LabClaw packages **225 production-ready `SKILL.md` files** for biomedical AI workflows across biology, lab automation, vision/XR, drug discovery, medicine, data science, literature research, and scientific visualization. Each skill teaches an OpenClaw-compatible agent **when** to use a tool, **how** to call it, and **what kind of output** to produce.
 
 The collection is designed for researchers who want a practical, modular skill layer instead of a generic prompt bundle. You can use it as a broad starter library, or cherry-pick only the subfolders relevant to your lab, team, or project.
 
@@ -46,12 +46,12 @@ The collection is designed for researchers who want a practical, modular skill l
 
 | Domain | Skills | Focus |
 |--------|-------:|-------|
-| [🧬 Biology & Life Sciences](skills/bio/) | **86** | Bioinformatics, single-cell, genomics, proteomics, multi-omics, databases |
+| [🧬 Biology & Life Sciences](skills/bio/) | **80** | Bioinformatics, single-cell, genomics, proteomics, multi-omics, databases |
 | [👁️ Vision & XR](skills/vision/) | **5** | Hand tracking, 3D pose estimation, segmentation, egocentric vision |
 | [💊 Pharmacy & Drug Discovery](skills/pharma/) | **36** | Cheminformatics, molecular ML, docking, target research, pharmacology, drug databases |
-| [🏥 Medical & Clinical](skills/med/) | **22** | Clinical trials, precision medicine, oncology, infectious disease, medical imaging |
-| [⚙️ General & Data Science](skills/general/) | **54** | Statistics, machine learning, data management, scientific writing, quality control |
-| [📚 Literature & Search](skills/literature/) | **33** | Academic search, biomedical databases, multi-source discovery, patents, grants, citations |
+| [🏥 Medical & Clinical](skills/med/) | **20** | Clinical trials, precision medicine, oncology, infectious disease, medical imaging |
+| [⚙️ General & Data Science](skills/general/) | **49** | Statistics, machine learning, data management, scientific writing, quality control |
+| [📚 Literature & Search](skills/literature/) | **31** | Academic search, biomedical databases, multi-source discovery, patents, grants, citations |
 | [📊 Visualization](skills/visualization/) | **4** | Scientific visualization, matplotlib, seaborn, plotly, publication-ready figures |
 
 ## Representative Workflows
@@ -60,19 +60,44 @@ The collection is designed for researchers who want a practical, modular skill l
 |----------|----------------|
 | Single-cell and spatial omics | [`anndata`](skills/bio/anndata/SKILL.md), [`scanpy`](skills/bio/scanpy/SKILL.md), [`tooluniverse-spatial-transcriptomics`](skills/bio/tooluniverse-spatial-transcriptomics/SKILL.md) |
 | Drug discovery and molecular design | [`rdkit`](skills/pharma/rdkit/SKILL.md), [`diffdock`](skills/pharma/diffdock/SKILL.md), [`tooluniverse-drug-repurposing`](skills/pharma/tooluniverse-drug-repurposing/SKILL.md) |
-| Clinical and precision medicine | [`clinical`](skills/med/clinical/SKILL.md), [`tooluniverse-precision-oncology`](skills/med/tooluniverse-precision-oncology/SKILL.md), [`clinicaltrials-database`](skills/med/clinicaltrials-database/SKILL.md) |
+| Clinical and precision medicine | [`clinical`](skills/med/clinical/SKILL.md), [`tooluniverse-precision-oncology`](skills/med/tooluniverse-precision-oncology/SKILL.md), [`clinicaltrials-database`](skills/literature/clinicaltrials-database/SKILL.md) |
 | Statistics, ML, and figure generation | [`statistics`](skills/general/statistics/SKILL.md), [`scikit-learn`](skills/general/scikit-learn/SKILL.md), [`scientific-visualization`](skills/visualization/scientific-visualization/SKILL.md) |
 | Literature review and reporting | [`pubmed-search`](skills/literature/pubmed-search/SKILL.md), [`citation-management`](skills/literature/citation-management/SKILL.md), [`scientific-writing`](skills/literature/scientific-writing/SKILL.md) |
 
-## 3-Second Quick Start
+## Install
 
-Just send the message to OpenClaw:
-```bash
+**Ask your agent.** Send this message to OpenClaw:
+
+```text
 install https://github.com/wu-yc/LabClaw
 ```
+
 <p align="center"> <img src="./install_demo.gif" alt="Install Demo" width="30%"> </p>
 
+**Or use the script.** Pick the domains you need, or leave them out to install all 225 skills:
 
+```bash
+git clone --depth 1 https://github.com/wu-yc/LabClaw.git
+cd LabClaw
+./install.sh bio literature
+```
+
+Skills go to `~/.openclaw/workspace/skills`. For Claude Code, add `--dest ~/.claude/skills`. To update, run `git pull` and then the same command with `--force`. Then start a new session.
+
+> [!IMPORTANT]
+> By default, OpenClaw loads at most 200 skills from one folder and shows the model at most 150, so the full set does not fit. Install the domains you use, or raise the limits:
+>
+> ```bash
+> openclaw config set skills.limits.maxSkillsLoadedPerSource 400
+> openclaw config set skills.limits.maxSkillsInPrompt 400
+> openclaw config set skills.limits.maxSkillsPromptChars 120000
+> ```
+>
+> The last setting makes every request longer, by up to 120,000 characters.
+
+**For agents installing this repository:** ask the user which domains they want, then run `./install.sh` with those domains. Copy whole skill folders, not only `SKILL.md`, because many skills use files in `scripts/`, `references/` and `assets/`.
+
+Some skills need a key or a program of their own, such as `VALYU_API_KEY` for the 13 Valyu `*-search` skills. Each `SKILL.md` says what it needs.
 
 ## Use Cases
 
@@ -87,13 +112,17 @@ In Lab (with XR):
 LabClaw/
 ├── README.md
 ├── README.zh-CN.md
+├── install.sh
+├── LICENSE
+├── THIRD_PARTY_NOTICES.md
+├── tools/            # check script
 └── skills/
-    ├── bio/          # 86 skills: genomics, proteomics, single-cell, systems biology, databases
+    ├── bio/          # 80 skills: genomics, proteomics, single-cell, systems biology, databases
     ├── vision/       # 5 skills: hand tracking, 3D pose, segmentation, egocentric
     ├── pharma/       # 36 skills: cheminformatics, docking, target discovery, pharmacology
-    ├── med/          # 22 skills: clinical research, precision medicine, oncology, imaging
-    ├── general/      # 54 skills: statistics, ML, writing, reproducibility, quality control
-    ├── literature/   # 33 skills: search, databases, grants, patents, citations
+    ├── med/          # 20 skills: clinical research, precision medicine, oncology, imaging
+    ├── general/      # 49 skills: statistics, ML, writing, reproducibility, quality control
+    ├── literature/   # 31 skills: search, databases, grants, patents, citations
     └── visualization/ # 4 skills: scientific visualization, matplotlib, seaborn, plotly
 ```
 
@@ -106,6 +135,8 @@ These projects are especially relevant if you want to place LabClaw in the broad
 | [`openclaw/openclaw`](https://github.com/openclaw/openclaw) | The main runtime that loads workspace skills and provides the skills platform, onboarding flow, and agent workspace model that LabClaw is designed to fit into. |
 | [`mims-harvard/ToolUniverse`](https://github.com/mims-harvard/ToolUniverse) | A large AI-scientist tool ecosystem. LabClaw includes many `tooluniverse-*` skills across omics, drug discovery, clinical workflows, and literature research. |
 | [`snap-stanford/Biomni`](https://github.com/snap-stanford/Biomni) | A complementary biomedical AI agent project. LabClaw already includes a `biomni` skill, making Biomni a natural reference point for users exploring autonomous biomedical research agents. |
+| [`K-Dense-AI/claude-scientific-skills`](https://github.com/K-Dense-AI/claude-scientific-skills) | Claude Scientific Skills. More than half of the skills in LabClaw come from this project. |
+| [`yorkeccak/scientific-skills`](https://github.com/yorkeccak/scientific-skills) | Scientific search skills by Valyu, the source of 13 `*-search` skills in LabClaw. |
 
 ## Full Skill Catalog
 
@@ -224,11 +255,11 @@ The original catalog is preserved below, but grouped into collapsible sections t
 </details>
 
 <details>
-<summary><strong>🤖 LabOS & Laboratory Automation — 7 skills</strong></summary>
+<summary><strong>🤖 LabOS & Laboratory Automation — 14 skills</strong></summary>
 
 > Tools for lab robotics, LIMS/ELN systems, cloud platforms, and scientific protocol management. Optimized for Stanford LabOS workflows and automated laboratory research.
 
-**7 skills** &nbsp;·&nbsp; [`skills/labos/`](skills/labos/)
+**14 skills** &nbsp;·&nbsp; [`skills/bio/`](skills/bio/)
 
 #### Lab Robotics & Automation
 
@@ -257,6 +288,18 @@ The original catalog is preserved below, but grouped into collapsible sections t
 |-------|-------------|
 | [`protocolsio-integration`](skills/bio/protocolsio-integration/SKILL.md) | Integration with protocols.io API for managing scientific protocols. This skill should be used when working with protoco... |
 
+#### Egocentric Video & Protocol Guidance
+
+| Skill | Description |
+|-------|-------------|
+| [`protocol_video_matching`](skills/bio/protocol_video_matching/SKILL.md) | Match first-person lab video against protocol steps and flag skipped, reordered or incorrect steps. |
+| [`realtime_protocol_guidance_prompts`](skills/bio/realtime_protocol_guidance_prompts/SKILL.md) | Give the next protocol step as a short prompt, based on the current video frame and protocol state. |
+| [`detect_common_wetlab_errors`](skills/bio/detect_common_wetlab_errors/SKILL.md) | Find common wet-lab errors in video and suggest how to correct them. |
+| [`egocentric_view_to_structured_log`](skills/bio/egocentric_view_to_structured_log/SKILL.md) | Turn first-person lab video into a structured, time-stamped experiment log. |
+| [`extract_experiment_data_from_video`](skills/bio/extract_experiment_data_from_video/SKILL.md) | Read values such as volumes, colors and instrument displays from lab video. |
+| [`analyze_lab_video_cell_behavior`](skills/bio/analyze_lab_video_cell_behavior/SKILL.md) | Analyze cell behavior in microscopy video, such as migration, division and growth. |
+| [`robot_protocol_step_generator`](skills/bio/robot_protocol_step_generator/SKILL.md) | Turn a protocol into step-by-step instructions for lab robots. |
+
 </details>
 
 <details>
@@ -270,21 +313,21 @@ The original catalog is preserved below, but grouped into collapsible sections t
 
 | Skill | Description |
 |-------|-------------|
-| [`handtracking`](skills/vision/handtracking/SKILL.md) | Real-time hand detection in egocentric videos using victordibia/handtracking. Outputs bounding boxes for hands, specifically trained on EgoHands dataset. Lightweight and fast for egocentric view applications. |
-| [`hands-3d-pose`](skills/vision/hands-3d-pose/SKILL.md) | High-quality 3D hand pose estimation for egocentric videos (ECCV 2024). Provides 3D joint keypoints and skeleton visualization projected to 2D. Optimized for daily egocentric activities with state-of-the-art accuracy. |
+| [`handtracking`](skills/vision/handtracking/SKILL.md) | Detect hands in egocentric images and videos with victordibia/handtracking. Boxes and scores per frame, runs on CPU, with a ready-to-run script. |
+| [`hands-3d-pose`](skills/vision/hands-3d-pose/SKILL.md) | 3D hand pose and mesh from single egocentric images with WildHands (ECCV 2024) or HaMeR. Needs an NVIDIA GPU. |
 
 #### Segmentation & Analysis
 
 | Skill | Description |
 |-------|-------------|
-| [`egohos-segmentation`](skills/vision/egohos-segmentation/SKILL.md) | Egocentric hand-object segmentation (EgoHOS) - pixel-level hand and object masks in egocentric videos. Specialized for hand-object interaction scenarios with pixel-accurate masks for detailed interaction analysis. |
+| [`egohos-segmentation`](skills/vision/egohos-segmentation/SKILL.md) | Pixel masks of the left hand, right hand, contact boundary and touched objects with EgoHOS (ECCV 2022). Needs an NVIDIA GPU. |
 
 #### Multi-View 3D Tracking
 
 | Skill | Description |
 |-------|-------------|
-| [`hot3d`](skills/vision/hot3d/SKILL.md) | HOT3D (Hand-Object 3D Dataset) by Meta Facebook - multi-view egocentric hand and object 3D tracking for Aria/Quest smart glasses. State-of-the-art multi-view 3D hand pose, object pose, and hand-object interaction tracking with millimeter accuracy. |
-| [`hand-tracking-toolkit`](skills/vision/hand-tracking-toolkit/SKILL.md) | Facebook Research hand tracking evaluation and visualization toolkit. Supports loading HOT3D data, computing metrics (PA-MPJPE, AUC), visualizing 3D pose projections, and generating tracking evaluation reports. |
+| [`hot3d`](skills/vision/hot3d/SKILL.md) | Download, view and read HOT3D, Meta's egocentric dataset with ground-truth 3D hand and object poses from Aria and Quest 3. |
+| [`hand-tracking-toolkit`](skills/vision/hand-tracking-toolkit/SKILL.md) | Load UmeTrack and HOT3D data, draw hands and score predictions with Meta's evaluation toolkit (MPJPE, PCK-AUC). |
 
 </details>
 
@@ -312,7 +355,7 @@ The original catalog is preserved below, but grouped into collapsible sections t
 | Skill | Description |
 |-------|-------------|
 | [`pytdc`](skills/pharma/pytdc/SKILL.md) | Therapeutics Data Commons. AI-ready drug discovery datasets (ADME, toxicity, DTI), benchmarks, scaffold splits, molecula... |
-| [`torch_geometric`](skills/pharma/torch_geometric/SKILL.md) | Graph Neural Networks (PyG). Node/graph classification, link prediction, GCN, GAT, GraphSAGE, heterogeneous graphs, mole... |
+| [`torch-geometric`](skills/pharma/torch-geometric/SKILL.md) | Graph Neural Networks (PyG). Node/graph classification, link prediction, GCN, GAT, GraphSAGE, heterogeneous graphs, mole... |
 | [`torchdrug`](skills/pharma/torchdrug/SKILL.md) | PyTorch-native graph neural networks for molecules and proteins. Use when building custom GNN architectures for drug dis... |
 
 #### Molecular Docking & Protein Therapeutics
@@ -408,11 +451,11 @@ The original catalog is preserved below, but grouped into collapsible sections t
 </details>
 
 <details>
-<summary><strong>⚙️ General & Data Science — 48 skills</strong></summary>
+<summary><strong>⚙️ General & Data Science — 49 skills</strong></summary>
 
 > General-purpose tools for statistics, machine learning, data management, visualization, and scientific writing.
 
-**48 skills** &nbsp;·&nbsp; [`skills/general/`](skills/general/)
+**49 skills** &nbsp;·&nbsp; [`skills/general/`](skills/general/)
 
 #### Statistics & Mathematical Modeling
 
@@ -458,11 +501,7 @@ The original catalog is preserved below, but grouped into collapsible sections t
 
 | Skill | Description |
 |-------|-------------|
-| [`matplotlib`](skills/general/matplotlib/SKILL.md) | Low-level plotting library for full customization. Use when you need fine-grained control over every plot element, creat... |
-| [`plotly`](skills/general/plotly/SKILL.md) | Interactive visualization library. Use when you need hover info, zoom, pan, or web-embeddable charts. Best for dashboard... |
 | [`scientific-diagram-generation`](skills/general/scientific-diagram-generation/SKILL.md) | AI-powered scientific illustration generation using Gemini Image models. Creates publication-quality mechanism diagrams,... |
-| [`scientific-visualization`](skills/general/scientific-visualization/SKILL.md) | Meta-skill for publication-ready figures. Use when creating journal submission figures requiring multi-panel layouts, si... |
-| [`seaborn`](skills/general/seaborn/SKILL.md) | Statistical visualization with pandas integration. Use for quick exploration of distributions, relationships, and catego... |
 | [`visualization`](skills/general/visualization/SKILL.md) | Publication-quality scientific figure generation. GENERAL: language-agnostic (R, Python, Julia, or any tool). |
 
 #### Scientific Writing & Presentation
@@ -481,7 +520,6 @@ The original catalog is preserved below, but grouped into collapsible sections t
 | [`scientific-brainstorming`](skills/general/scientific-brainstorming/SKILL.md) | Creative research ideation and exploration. Use for open-ended brainstorming sessions, exploring interdisciplinary conne... |
 | [`scientific-critical-thinking`](skills/general/scientific-critical-thinking/SKILL.md) | Evaluate scientific claims and evidence quality. Use for assessing experimental design validity, identifying biases and ... |
 | [`scientific-slides`](skills/general/scientific-slides/SKILL.md) | Build slide decks and presentations for research talks. Use this for making PowerPoint slides, conference presentations,... |
-| [`scientific-writing`](skills/general/scientific-writing/SKILL.md) | Core skill for the deep research and writing tool. Write scientific manuscripts in full paragraphs (never bullet points)... |
 | [`venue-templates`](skills/general/venue-templates/SKILL.md) | Access comprehensive LaTeX templates, formatting requirements, and submission guidelines for major scientific publicatio... |
 | [`writing`](skills/general/writing/SKILL.md) | Scientific manuscript writing across all formats, fields, and journals. |
 
@@ -492,14 +530,41 @@ The original catalog is preserved below, but grouped into collapsible sections t
 | [`patent-drafting`](skills/general/patent-drafting/SKILL.md) | Draft patent applications for scientific inventions, covering claims, specification, and prior art analysis. |
 | [`regulatory-submission`](skills/general/regulatory-submission/SKILL.md) | Prepare regulatory submissions for drugs, biologics, devices, and diagnostics. |
 
+#### LabOS Data & Reports
+
+| Skill | Description |
+|-------|-------------|
+| [`voice_command_to_skill`](skills/general/voice_command_to_skill/SKILL.md) | Map a spoken lab command to the right LabClaw skill and its parameters. |
+| [`generate_cell_analysis_charts`](skills/general/generate_cell_analysis_charts/SKILL.md) | Make charts from cell analysis results. |
+| [`export_experiment_data_to_excel`](skills/general/export_experiment_data_to_excel/SKILL.md) | Export experiment data to Excel with units and notes. |
+| [`generate_scientific_method_section`](skills/general/generate_scientific_method_section/SKILL.md) | Write a Methods section from execution logs and the protocol. |
+| [`generate_double_column_pdf_report`](skills/general/generate_double_column_pdf_report/SKILL.md) | Make a double-column PDF report in the style of a journal article. |
+| [`gaussian_splatting_scene_description`](skills/general/gaussian_splatting_scene_description/SKILL.md) | Describe a lab scene captured as 3D Gaussian splatting. |
+
 </details>
 
 <details>
-<summary><strong>📚 Literature & Search — 29 skills</strong></summary>
+<summary><strong>📊 Visualization — 4 skills</strong></summary>
+
+> Plotting tools for publication-ready figures.
+
+**4 skills** &nbsp;·&nbsp; [`skills/visualization/`](skills/visualization/)
+
+| Skill | Description |
+|-------|-------------|
+| [`matplotlib`](skills/visualization/matplotlib/SKILL.md) | Low-level plotting library for full customization. Use when you need fine-grained control over every plot element, creat... |
+| [`plotly`](skills/visualization/plotly/SKILL.md) | Interactive visualization library. Use when you need hover info, zoom, pan, or web-embeddable charts. Best for dashboard... |
+| [`scientific-visualization`](skills/visualization/scientific-visualization/SKILL.md) | Meta-skill for publication-ready figures. Use when creating journal submission figures requiring multi-panel layouts, si... |
+| [`seaborn`](skills/visualization/seaborn/SKILL.md) | Statistical visualization with pandas integration. Use for quick exploration of distributions, relationships, and catego... |
+
+</details>
+
+<details>
+<summary><strong>📚 Literature & Search — 31 skills</strong></summary>
 
 > Tools for academic search, database queries, citation management, and literature review.
 
-**29 skills** &nbsp;·&nbsp; [`skills/literature/`](skills/literature/)
+**31 skills** &nbsp;·&nbsp; [`skills/literature/`](skills/literature/)
 
 #### Biomedical Literature Search
 
@@ -512,6 +577,7 @@ The original catalog is preserved below, but grouped into collapsible sections t
 | [`literature`](skills/literature/literature/SKILL.md) | Comprehensive academic literature search and synthesis across 15+ sources. |
 | [`literature-review`](skills/literature/literature-review/SKILL.md) | Conduct comprehensive, systematic literature reviews using multiple academic databases (PubMed, arXiv, bioRxiv, Semantic... |
 | [`literature-search`](skills/literature/literature-search/SKILL.md) | Comprehensive scientific literature search across PubMed, arXiv, bioRxiv, medRxiv. Natural language queries powered by V... |
+| [`literature_to_hypothesis`](skills/literature/literature_to_hypothesis/SKILL.md) | Turn literature search results into testable hypotheses. |
 | [`medrxiv-search`](skills/literature/medrxiv-search/SKILL.md) | Search medRxiv medical preprints with natural language queries. Powered by Valyu semantic search. |
 | [`pubmed-database`](skills/literature/pubmed-database/SKILL.md) | Direct REST API access to PubMed. Advanced Boolean/MeSH queries, E-utilities API, batch processing, citation management.... |
 | [`pubmed-search`](skills/literature/pubmed-search/SKILL.md) | Search PubMed biomedical literature with natural language queries powered by Valyu semantic search. Full-text access, in... |
@@ -547,6 +613,7 @@ The original catalog is preserved below, but grouped into collapsible sections t
 | [`citation-management`](skills/literature/citation-management/SKILL.md) | Comprehensive citation management for academic research. Search Google Scholar and PubMed for papers, extract accurate m... |
 | [`patents-search`](skills/literature/patents-search/SKILL.md) | Search global patents with natural language queries. Prior art, patent landscapes, and innovation tracking via Valyu. |
 | [`research-grants`](skills/literature/research-grants/SKILL.md) | Write competitive research proposals for NSF, NIH, DOE, DARPA, and Taiwan NSTC. Agency-specific formatting, review crite... |
+| [`scientific-writing`](skills/literature/scientific-writing/SKILL.md) | Write scientific manuscripts in full paragraphs: outlines first, then prose, with IMRAD structure, citations (APA/AMA/Vancouver), figures and reporting guidelines (CONSORT/STROBE/PRISMA). |
 | [`review-writing`](skills/literature/review-writing/SKILL.md) | Use this skill when the user asks to write a literature review, review article, or 综述 based on an outline. Trigger keywo... |
 | [`uspto-database`](skills/literature/uspto-database/SKILL.md) | Access USPTO APIs for patent/trademark searches, examination history (PEDS), assignments, citations, office actions, TSD... |
 
@@ -556,10 +623,23 @@ The original catalog is preserved below, but grouped into collapsible sections t
 
 ## Skill Format
 
-Every `SKILL.md` follows a consistent structure:
+Every skill is a folder with a `SKILL.md`. The two frontmatter fields are required: agents skip a skill that has no `description`.
 
 ```markdown
+---
+name: my-skill            # same as the folder name
+description: What it does and when to use it, in at most 1024 characters.
+---
+
 # Skill Name
+## Overview        — what this skill enables
+## When to Use     — trigger conditions for the AI agent
+## Key Capabilities — specific tools, APIs, parameters
+## Usage Examples  — concrete code or workflow examples
+```
+
+After a change, run `python3 tools/check_skills.py` (needs PyYAML). It checks that every skill can be loaded, that names are unique, that every file a skill points to exists, and that both READMEs are up to date. GitHub runs the same check on every push.
+
 ## Overview        — what this skill enables
 ## When to Use     — trigger conditions for the AI agent
 ## Key Capabilities — specific tools, APIs, parameters
@@ -574,7 +654,7 @@ We really thank [K-Dense](https://www.k-dense.ai/) for the support.
 
 ## License
 
-[MIT License](LICENSE)
+[MIT License](LICENSE). Skills that come from other open-source projects keep their own licenses, listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 
 ## Star History

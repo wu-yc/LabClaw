@@ -588,8 +588,8 @@ viable_candidates = [r for r in admet_results if r['pass']]
 
 ## Resources
 
-For comprehensive disease analysis, see [disease-intelligence-gatherer skill](../disease-intelligence-gatherer/SKILL.md).
+For comprehensive disease analysis, use the `tooluniverse-disease-research` skill.
 
-For compound property analysis, see [chemical-compound-retrieval skill](../chemical-compound-retrieval/SKILL.md).
+For compound property analysis, use the `tooluniverse-chemical-compound-retrieval` skill.
 
-For detailed ToolUniverse SDK usage, see [tooluniverse-sdk skill](../tooluniverse-sdk/SKILL.md).
+For detailed ToolUniverse SDK usage, see the [ToolUniverse repository](https://github.com/mims-harvard/ToolUniverse).

@@ -1,3 +1,8 @@
+---
+name: chemistry
+description: Computational chemistry, cheminformatics and drug discovery workflows. Use when planning molecular property prediction, virtual screening, docking or lead optimization before opening a tool-specific skill.
+---
+
 # Chemistry & Drug Discovery
 
 ## Overview

@@ -1,3 +1,8 @@
+---
+name: fair-data
+description: Make scientific data FAIR (Findable, Accessible, Interoperable, Reusable). Use when preparing a dataset, metadata, repository deposit or data management plan for sharing or publication.
+---
+
 # FAIR Data Principles — Findable, Accessible, Interoperable, Reusable
 
 ## Overview

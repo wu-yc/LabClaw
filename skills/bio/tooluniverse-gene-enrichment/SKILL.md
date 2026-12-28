@@ -158,7 +158,6 @@ mapped = tu.tools.STRING_map_identifiers(
 # Use preferredName for canonical symbols
 ```
 
-**See**: references/id_conversion.md for complete examples
 
 ### Step 3: Primary Enrichment with gseapy
 
@@ -228,7 +227,6 @@ reactome_result = tu.tools.ReactomeAnalysis_pathway_enrichment(
 )
 ```
 
-**See**: references/cross_validation.md for comparison strategies
 
 ### Step 5: Report Compilation
 
@@ -281,7 +279,6 @@ reactome_result = tu.tools.ReactomeAnalysis_pathway_enrichment(
 | Worm | 6239 | Limited | Yes | Yes | Yes (projection) |
 | Yeast | 4932 | Limited | Yes | Yes | Yes |
 
-**See**: references/organism_support.md for organism-specific libraries
 
 ---
 
@@ -319,7 +316,6 @@ Flow: Use organism='mouse' for gseapy → organism=10090 for PANTHER/STRING →
 Use: When working with non-human organisms
 ```
 
-**See**: references/common_patterns.md for more examples
 
 ---
 
@@ -373,28 +369,20 @@ All detailed examples, code blocks, and advanced topics have been moved to `refe
 - **references/ora_workflow.md** - Complete ORA examples with all databases
 - **references/gsea_workflow.md** - Complete GSEA workflow with ranked lists
 - **references/enrichr_guide.md** - All 225+ Enrichr libraries and usage
-- **references/cross_validation.md** - Multi-source validation strategies
-- **references/id_conversion.md** - Gene ID disambiguation and conversion
 - **references/tool_parameters.md** - Complete tool parameter reference
-- **references/organism_support.md** - Organism-specific configurations
-- **references/common_patterns.md** - Detailed use case examples
 - **references/troubleshooting.md** - Complete troubleshooting guide
-- **references/multiple_testing.md** - Correction methods (BH, Bonferroni, BY)
-- **references/report_template.md** - Standard report format
 
-Helper scripts:
+Helper script:
 - **scripts/format_enrichment_output.py** - Format results for reports
-- **scripts/compare_enrichment_sources.py** - Cross-validation analysis
-- **scripts/filter_by_gene_set_size.py** - Filter terms by size
 
 ---
 
 ## Resources
 
-For network-level analysis: [tooluniverse-network-pharmacology](../tooluniverse-network-pharmacology/SKILL.md)
-For disease characterization: [tooluniverse-multiomic-disease-characterization](../tooluniverse-multiomic-disease-characterization/SKILL.md)
-For spatial omics: [tooluniverse-spatial-omics-analysis](../tooluniverse-spatial-omics-analysis/SKILL.md)
-For protein interactions: [tooluniverse-protein-interactions](../tooluniverse-protein-interactions/SKILL.md)
+For network-level analysis: the `tooluniverse-network-pharmacology` skill
+For disease characterization: the `tooluniverse-multiomic-disease-characterization` skill
+For spatial omics: the `tooluniverse-spatial-omics-analysis` skill
+For protein interactions: the `tooluniverse-protein-interactions` skill
 
 gseapy documentation: https://gseapy.readthedocs.io/
 PANTHER API: http://pantherdb.org/services/oai/pantherdb/

@@ -1,3 +1,8 @@
+---
+name: reproducibility-checklist
+description: Check that research is reproducible, transparent and meets open science standards. Use before submitting a paper or releasing code and data, or when auditing an analysis.
+---
+
 # Reproducibility Checklist — Open Science Best Practices
 
 ## Overview

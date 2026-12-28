@@ -33,11 +33,13 @@ Search the complete ClinicalTrials.gov database of clinical studies using natura
 
 The `scripts/search` commands in this documentation are relative to this skill's installation directory.
 
-Before running any command, locate the script using:
+`scripts/search` is in the same folder as this `SKILL.md`. Set its full path once, for example:
 
 ```bash
-CLINICAL_TRIALS_SCRIPT=$(find ~/.claude/plugins/cache -name "search" -path "*/clinical-trials-search/*/scripts/*" -type f 2>/dev/null | head -1)
+CLINICAL_TRIALS_SCRIPT="{baseDir}/scripts/search"
 ```
+
+`{baseDir}` is the folder that holds this `SKILL.md`. If your agent does not fill it in, write the path yourself.
 
 Then use the full path for all commands:
 ```bash

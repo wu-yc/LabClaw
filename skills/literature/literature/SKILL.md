@@ -1,3 +1,8 @@
+---
+name: literature
+description: Plan and run academic literature searches and reviews. Use when choosing databases, building a search strategy, screening papers or summarizing the evidence on a topic.
+---
+
 # Literature Search & Review
 
 ## Overview

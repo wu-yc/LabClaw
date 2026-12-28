@@ -1,0 +1,4 @@
+# Paths that a skill mentions but that belong to another repository the skill tells the user to clone.
+# Format: <skill folder>:<path>
+hand-tracking-toolkit:scripts/write_annotations_files.py
+hand-tracking-toolkit:scripts/run_evaluation.py

@@ -33,11 +33,13 @@ Search the complete FDA drug labels database including prescribing information, 
 
 The `scripts/search` commands in this documentation are relative to this skill's installation directory.
 
-Before running any command, locate the script using:
+`scripts/search` is in the same folder as this `SKILL.md`. Set its full path once, for example:
 
 ```bash
-DRUG_LABELS_SCRIPT=$(find ~/.claude/plugins/cache -name "search" -path "*/drug-labels-search/*/scripts/*" -type f 2>/dev/null | head -1)
+DRUG_LABELS_SCRIPT="{baseDir}/scripts/search"
 ```
+
+`{baseDir}` is the folder that holds this `SKILL.md`. If your agent does not fill it in, write the path yourself.
 
 Then use the full path for all commands:
 ```bash

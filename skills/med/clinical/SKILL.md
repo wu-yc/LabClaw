@@ -1,3 +1,8 @@
+---
+name: clinical
+description: Clinical study design, statistical analysis and regulatory compliance for medical research. Use when planning or reporting a clinical trial or observational study, or choosing a reporting guideline.
+---
+
 # Clinical Research
 
 ## Overview

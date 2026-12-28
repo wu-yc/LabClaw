@@ -1,3 +1,8 @@
+---
+name: visualization
+description: Principles for publication-quality scientific figures in any language or tool (R, Python, Julia). Use when choosing a chart type, or fixing color, layout and export settings for a journal figure.
+---
+
 # Scientific Visualization
 
 ## Overview

@@ -1,3 +1,8 @@
+---
+name: academic-literature-search
+description: Search PubMed, bioRxiv and arXiv, and format, check and renumber citations in GB/T 7714-2015 style. Use for finding papers, PMID or DOI lookups and reference lists, including Chinese requests such as 搜文献, 检索, 找论文, 参考文献, 引用 and 批量引用. Needs a PubMed MCP server.
+---
+
 # Academic Literature Search — 学术文献检索与引用管理
 
 Use this skill when the user asks to search for academic papers, retrieve literature, generate citations, format references, or any task involving PubMed, bioRxiv, arXiv, or academic reference management. Trigger keywords: "搜文献", "检索", "找论文", "参考文献", "引用", "citation", "search papers", "PubMed", "bioRxiv", "arXiv", "GB/T 7714", "PMID", "DOI", "批量引用".

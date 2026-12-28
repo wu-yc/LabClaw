@@ -1,3 +1,8 @@
+---
+name: writing
+description: Write scientific manuscripts across formats, fields and journals. Use when drafting or revising an abstract, introduction, methods, results or discussion, or replying to reviewers.
+---
+
 # Academic Writing
 
 ## Overview

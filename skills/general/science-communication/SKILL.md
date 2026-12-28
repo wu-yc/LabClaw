@@ -1,3 +1,8 @@
+---
+name: science-communication
+description: Turn complex scientific findings into engaging content for non-specialist audiences. Use for press releases, plain-language summaries, social posts, talks for the public and lay abstracts.
+---
+
 # Science Communication — Making Research Accessible
 
 ## Overview

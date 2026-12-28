@@ -1,3 +1,8 @@
+---
+name: statistics
+description: Statistical methods for scientific research, including test selection, assumption checks, power analysis and quality control. Use when choosing a statistical test, planning sample size or reviewing an analysis.
+---
+
 # Statistical Analysis & Quality Control
 
 ## Overview

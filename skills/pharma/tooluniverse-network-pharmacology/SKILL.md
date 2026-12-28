@@ -1305,8 +1305,8 @@ Flow:
 
 ## Resources
 
-For focused drug repurposing (without network analysis): [tooluniverse-drug-repurposing](../tooluniverse-drug-repurposing/SKILL.md)
-For target validation: [tooluniverse-drug-target-validation](../tooluniverse-drug-target-validation/SKILL.md)
-For adverse event detection: [tooluniverse-adverse-event-detection](../tooluniverse-adverse-event-detection/SKILL.md)
-For systems biology: [tooluniverse-systems-biology](../tooluniverse-systems-biology/SKILL.md)
-For protein interactions: [tooluniverse-protein-interactions](../tooluniverse-protein-interactions/SKILL.md)
+For focused drug repurposing (without network analysis): the `tooluniverse-drug-repurposing` skill
+For target validation: the `tooluniverse-drug-target-validation` skill
+For adverse event detection: the `tooluniverse-adverse-event-detection` skill
+For systems biology: the `tooluniverse-systems-biology` skill
+For protein interactions: the `tooluniverse-protein-interactions` skill

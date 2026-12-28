@@ -1,3 +1,8 @@
+---
+name: regulatory-submission
+description: Prepare regulatory submissions for drugs, biologics, devices and diagnostics to the FDA or EMA. Use when structuring a dossier such as an IND, NDA or 510(k), or checking what a submission needs.
+---
+
 # Regulatory Submission — FDA/EMA Dossier Structure
 
 ## Overview
